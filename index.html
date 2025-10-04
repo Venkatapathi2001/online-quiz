@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Quiz App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="quiz-container">
+    <h1>IBM Internship - Online Quiz</h1>
+    <!-- Progress Bar -->
+  <div class="progress-container">
+    <div id="progress-bar"></div>
+  </div>
+  <p id="progress-text">Question 1 of 5</p>
+    <div id="quiz-box">
+      <p id="question"></p>
+      <div id="options"></div>
+      <button id="next-btn">Save&Next</button>
+    </div>
+    <div id="result-box" class="hidden">
+      <h2>Your Score: <span id="score"></span></h2>
+      <button id="restart-btn">Restart Quiz</button>
+    </div>
+    <p id="timer">Time Left: <span id="time">40</span>s</p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

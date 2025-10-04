@@ -1,0 +1,97 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.quiz-container {
+  background: white;
+  padding: 20px;
+  width: 90%;
+  max-width: 400px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #aaa;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+#options button {
+  display: block;
+  width: 100%;
+  margin: 5px 0;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  background: #eee;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  font-size: 16px;
+}
+
+#options button:hover {
+  background: #d6d6f5;
+}
+
+/* When user clicks an option */
+#options button.selected {
+  background-color: #87CEFA; /* light blue */
+  color: white;
+}
+
+/* Correct answer after Next */
+#options button.correct {
+  background-color: #4CAF50; /* green */
+  color: white;
+}
+
+/* Wrong answer after Next */
+#options button.wrong {
+  background-color: #f44336; /* red */
+  color: white;
+}
+
+#next-btn, #restart-btn {
+  margin-top: 15px;
+  padding: 12px;
+  width: 100%;
+  border: none;
+  border-radius: 5px;
+  background: #4CAF50;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+#next-btn:hover, #restart-btn:hover {
+  background: #45a049;
+}
+
+.hidden {
+  display: none;
+}
+
+/* 📱 Responsive design */
+@media (max-width: 600px) {
+  body {
+    height: auto;
+    padding: 20px;
+    align-items: flex-start;
+  }
+
+  .quiz-container {
+    width: 100%;
+    padding: 15px;
+  }
+
+  #options button, 
+  #next-btn, 
+  #restart-btn {
+    font-size: 14px;
+    padding: 10px;
+  }
+}
